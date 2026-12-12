@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.6](https://github.com/OscillateLabsLLC/phal-plugin-save-conversations/compare/v0.2.5...v0.2.6) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** lock filelock 4.x for Python 3.11+ (3.10 resolves 4.1.0) ([ff98262](https://github.com/OscillateLabsLLC/phal-plugin-save-conversations/commit/ff98262767141f9013ee669593922b48624e5aa2))
+* **deps:** lock filelock 4.x for Python 3.11+ (Python 3.10 stays supported) ([6ed6567](https://github.com/OscillateLabsLLC/phal-plugin-save-conversations/commit/6ed6567809be601b397d75e9538b63985d695f97))
+
 ## [0.2.5](https://github.com/OscillateLabsLLC/phal-plugin-save-conversations/compare/v0.2.4...v0.2.5) (2026-11-04)
 
 
